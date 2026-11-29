@@ -1,0 +1,1 @@
+解壓縮後雙擊 presentation.html 開啟簡報。wiki/index.md 為知識庫入口，可用文字編輯器開啟。sources 是已查閱的五篇官方資料之中文摘要，不是原文全文。Word 為繳交報告，請補上個人資料並自行審閱。無須 GitHub。
